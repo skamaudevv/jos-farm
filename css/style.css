@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: var(--bg-color, grey);
+  color: var(--text-color, #000);
+  transition: background-color 0.5s, color 0.5s;
+  text-align: center;
+}
+
+header, footer {
+  background-color: #333;
+  color: #fff;
+  padding: 1em;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+}
+
+nav a:hover { text-decoration: underline; }
+
+section { padding: 60px; }
+
+ul{
+  list-style-position: inside;
+  padding: 0;
+}
+
+.product-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 200px;
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.product:hover { transform: scale(1.05); }
+
+form label { display: block; margin: 10px 0; }
+
+#theme-toggle { margin-top: 20px; }

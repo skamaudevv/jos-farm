@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOS FARM</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>WELCOME TO JOS FARM</h1>
+    <nav>
+         <a href="#home">HOME</a>
+         <a href="#products">PRODUCTS</a>
+         <a href="#about-us">ABOUT US</a>
+         <a href="#contact-us">CONTACT US</a>
+         <span id="cart-count">🛒 Cart: 0</span>
+    </nav> 
+
+    <!-- Home Section-->
+    <section id="home">
+        <h2 id="greeting"></h2>
+        <p id="date"></p>
+        <button id="theme-toggle">Toggle Theme</button>
+    </section>
+
+    <!-- Header Section -->
+    <header>
+        <h2>FRESH PRODUCE DAILY</h2>
+        <p>Experience the best farm-fresh products straight from our fields to your table.</p>
+        <button id="order-now">Order Now</button>
+    </header>
+    
+    <!-- About Us Section -->
+    <main>
+        <section id="about-us">
+            <h2>ABOUT US</h2>
+            <p>At JOS FARM, we are dedicated to providing high-quality, fresh produce directly from our farm to your home. Our commitment to sustainable farming practices ensures that you receive the best products while caring for the environment.</p>          
+            <section>
+            <h2>Our Values</h2>
+            <ul>
+                <li>Fresh ingredients</li>
+                <li>Friendly service</li>
+                <li>Supporting local farmers</li>
+            </ul> 
+        </section>
+    
+        <!-- Products Section -->
+        <section id="products">
+            <h2>OUR PRODUCTS</h2>
+            <article class="product-grid">
+
+                <article class="product">
+                    <h3>Dairy milk</h3>
+                    <img src="https://miro.medium.com/1*nkZ5k91Z_iGMrlHBbMFj3Q.jpeg" alt="Dairy milk" width="200" height="150">                
+                    <p>Pure and fresh dairy milk sourced from healthy cows on our farm.</p>
+                    <p>Ksh. 150 per litre</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+
+                <article class="product">
+                    <h3>Fresh Cabbages</h3>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaWQJLJ93AM5i9KT5ppAUzLKs7gz0mY2Dayw&s" alt="Fresh Cabbages" width="200" height="150">
+                    <p>Green and leafy cabbages perfect for salads and cooking.</p>
+                    <p>Ksh. 50 per kg</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+
+                <article class="product">
+                    <h3>Organic Carrots</h3>
+                    <img src="https://cnt.farmerstoyou.com/spree/images/attachments/000/012/985/small/organic_carrots_1820.jpg?1672238963" alt="Organic Carrots" width="200" height="150">
+                    <p>Crisp and sweet organic carrots, rich in vitamins and nutrients.</p>
+                    <p>Ksh. 80 per kg</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+
+                <article class="product">
+                    <h3>Farm Eggs</h3>
+                    <img src="https://cdn.mafrservices.com/sys-master-root/he1/h3d/17384441118750/72129_main.jpg?im=Resize=376x376" alt="Farm Eggs" width="200" height="150">
+                    <p>Fresh eggs collected daily from free-range hens.</p>
+                    <p>Ksh. 420 per tray</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+
+                <article class="product">
+                    <h3>Sweet Maize</h3>
+                    <img src="https://gardenbetty.com/wp-content/uploads/2021/06/corn-vs-maize-01.jpg" alt="Sweet Maize" width="200" height="150">
+                    <p>Delicious and tender sweet maize, perfect for grilling or boiling.</p>
+                    <p>Ksh. 60 per kg</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+                
+            </article>
+        </section>
+    </main>
+
+    <!-- Contact Us Section -->
+    <section id="contact-us">
+        <h2>CONTACT US</h2>
+        CONTACT US FROM: +254724261350
+        <form id="contact-form">
+            <label>Name:  <input type="text" id="name" required></label><br>
+            <label>Email:  <input type="email" id="email" required></label><br>
+            <label>Message: <textarea id="message" required></textarea></label><br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 JOS FARM. All rights reserved.</p>
+        <i>For website design and development contact: +254757950045</i>
+    </footer>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
